@@ -27,9 +27,7 @@ def slope_angle(x1, x2):
         minus_position = numerator_length // 2
         denominator_x2 = f"{x2}"
         leading_whitespaces = " " * (minus_position - len(denominator_x2) - 1)
-        denominator_str = (
-            leading_whitespaces + denominator_x2 + " - " + f"{x1}"
-        )
+        denominator_str = leading_whitespaces + denominator_x2 + " - " + f"{x1}"
 
         line1 = "-" * numerator_length
 

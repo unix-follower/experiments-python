@@ -17,7 +17,7 @@ unlink data
 export DATA_DIR="$(pwd)/data/"
 export OUTPUT_DIR="${DATA_DIR}out/"
 # Assume the data is in the separate git repo
-ln -s $HOME/experimental-java/data data
+ln -s $HOME/experiments-java/data data
 
 uv sync
 source .venv/bin/activate
