@@ -669,7 +669,7 @@ class DerivativeTest(unittest.TestCase):
         plt.figtext(
             0.05,
             0.0,
-            "f(x) = {0} f'(x) = {0}".format(round(f_result, 3), ),
+            "f(x) = {0} f'(x) = {0}".format(round(f_result, 3)),
         )
         plt.xlim(-1, x * 1.5)
         plt.ylim(-1, f_result * 1.5)
@@ -710,9 +710,7 @@ class DerivativeTest(unittest.TestCase):
             marker="o",
             markerfacecolor="black",
         )
-        plt.annotate(
-            f"f(x) = {f_result}", xy=(x, f_result), xytext=(x + 0.1, f_result)
-        )
+        plt.annotate(f"f(x) = {f_result}", xy=(x, f_result), xytext=(x + 0.1, f_result))
 
         y1 = a * 0 * np.power(x_axis, 0 - 1)
         plt.plot(
@@ -779,9 +777,7 @@ class DerivativeTest(unittest.TestCase):
             marker="o",
             markerfacecolor="black",
         )
-        plt.annotate(
-            f"f(x) = {f_result}", xy=(x, f_result), xytext=(x + 0.1, f_result)
-        )
+        plt.annotate(f"f(x) = {f_result}", xy=(x, f_result), xytext=(x + 0.1, f_result))
 
         y1 = a * np.power(x_axis, 0)
         plt.plot(
