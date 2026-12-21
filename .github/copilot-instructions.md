@@ -7,7 +7,7 @@ pandas, numpy, scipy, sympy, scikit-learn, torch, tensorflow, rdkit, sqlalchemy/
 ## Layout
 
 - `src/graph_theory/` – `analysis.ipynb` and `utils/ripe_parser.py` (RIPE Atlas traceroute NDJSON → networkx graph; argparse CLI).
-- `src/geospatial/by_gomel_analysis/analysis.ipynb` – geospatial analysis of Gomel (Belarus).
+- `src/geospatial/belarus/gomel/analysis.ipynb` – geospatial analysis of Gomel (Belarus).
 - `src/pc_hardware_analysis/` – GPU/PC component analysis (moved from another repo):
   - notebooks: `algebra_vulkan_profiles`, `calculus_vulkan_performance`, `multivariable_vulkan_optimization`,
     `binary_classification`, `ml_*` (data quality, feature engineering, regression/classification variants,
