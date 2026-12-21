@@ -1,5 +1,6 @@
 import osmnx as ox
-import src.utils.os_utils as os_utils
+
+from src.utils import os_utils
 
 
 def download_graph(city: str):
